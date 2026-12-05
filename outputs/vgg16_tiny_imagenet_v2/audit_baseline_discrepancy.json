@@ -1,0 +1,9 @@
+{
+  "checkpoint_selection_rule": "lowest validation LOSS (not highest accuracy)",
+  "selected_epoch": 12,
+  "logged_val_top1_at_selected_epoch": 0.7725118483412322,
+  "logged_val_top1_at_last_epoch": 0.7938388625592417,
+  "best_val_top1_any_epoch": 0.8080568720379147,
+  "reloaded_checkpoint_val_top1_fp32": 0.7725118483412322,
+  "note": "The gap between the last epoch and the selected checkpoint is explained by selection on val loss; val was also the test set in the original notebook. Here the reported test set is held out."
+}

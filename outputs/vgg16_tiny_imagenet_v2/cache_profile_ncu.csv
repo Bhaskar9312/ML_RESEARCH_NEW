@@ -1,0 +1,4 @@
+ncu_status,model
+unavailable: Nsight Compute (ncu) not found or no CUDA,baseline
+unavailable: Nsight Compute (ncu) not found or no CUDA,conventional_pruned
+unavailable: Nsight Compute (ncu) not found or no CUDA,cache_aware_pruned

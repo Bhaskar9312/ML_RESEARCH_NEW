@@ -1,0 +1,14 @@
+method,layer,original_channels,remaining_channels,pruned_channels,pruning_ratio,requested_pruning_ratio
+conventional,0,64,48,16,0.25,0.2
+conventional,1,64,48,16,0.25,0.2
+conventional,2,128,104,24,0.1875,0.2
+conventional,3,128,104,24,0.1875,0.2
+conventional,4,256,208,48,0.1875,0.2
+conventional,5,256,208,48,0.1875,0.2
+conventional,6,256,208,48,0.1875,0.2
+conventional,7,512,408,104,0.203125,0.2
+conventional,8,512,408,104,0.203125,0.2
+conventional,9,512,408,104,0.203125,0.2
+conventional,10,512,408,104,0.203125,0.2
+conventional,11,512,408,104,0.203125,0.2
+conventional,12,512,408,104,0.203125,0.2

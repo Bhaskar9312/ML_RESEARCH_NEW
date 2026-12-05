@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-11-10T20:17:04.318074",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.5.1+cu121",
+  "device": "cuda",
+  "cuda_available": true,
+  "data_root": "C:\\Users\\tejai\\OneDrive\\Desktop\\ML-PROJECT\\tiny-imagenet-200\\tiny-imagenet-200",
+  "smoke_test": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "gpu_name": "NVIDIA GeForce RTX 2050",
+  "gpu_memory_bytes": 4294443008,
+  "gpu_l2_cache_bytes": 1048576,
+  "compute_capability": "8.6",
+  "cuda_runtime": "12.1",
+  "cudnn": 90100,
+  "l2_mb_used_for_budgets": 1.0,
+  "nvidia_smi": "NVIDIA GeForce RTX 2050, 592.27, 8.03 W, [N/A]",
+  "ncu_path": null,
+  "nvml_power_available": false,
+  "nvml_unavailable_reason": "pynvml not installed (pip install nvidia-ml-py)",
+  "ncu_note": "Nsight Compute (ncu) not found -> L2 hit/miss counters unavailable. Install Nsight Compute (CUDA toolkit).",
+  "test_source": "WARNING: official val/ unavailable (Missing Tiny ImageNet validation images or val_annotations.txt.); test == validation split (optimistic)",
+  "selected_cache_budget_mb": 1.0,
+  "budget_selection_rule": "max validation top-1 among cache-aware budgets with MACs <= 1.05 x conventional-pruned MACs (test set not used)"
+}

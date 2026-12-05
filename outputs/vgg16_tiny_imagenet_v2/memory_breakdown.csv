@@ -1,0 +1,4 @@
+model,param_memory_mb,peak_allocated_mb,peak_reserved_mb,activation_workspace_mb
+baseline,57.59912109375,171.740234375,184.0,96.14111328125
+conventional_pruned,37.11083984375,126.9404296875,160.0,72.07958984375
+cache_aware_pruned,24.64892578125,134.5224609375,204.0,92.12353515625

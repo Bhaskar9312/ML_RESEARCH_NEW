@@ -1,0 +1,4 @@
+model,gpu_kernel_ms_per_iter,kernels_per_iter,wall_ms_per_iter_incl_profiler
+baseline,0.0,0.0,47.13397000450641
+conventional_pruned,0.0,0.0,46.466749999672174
+cache_aware_pruned,0.0,0.0,34.19018000131473

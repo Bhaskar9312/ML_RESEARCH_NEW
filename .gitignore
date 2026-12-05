@@ -1,0 +1,6 @@
+﻿tiny-imagenet-200/
+outputs/**/checkpoints/
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
