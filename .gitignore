@@ -1,6 +1,17 @@
-﻿tiny-imagenet-200/
+# Exclude datasets and checkpoints
+tiny-imagenet-200/
+data/
 outputs/**/checkpoints/
 *.pt
 *.pth
+
+# Python temporary files
 __pycache__/
+*.pyc
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
